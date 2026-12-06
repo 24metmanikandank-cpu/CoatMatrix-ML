@@ -14,7 +14,7 @@ from sklearn.metrics import mean_absolute_error, r2_score
 
 BASE_DIR = Path(__file__).resolve().parent
 
-DATA_PATH = BASE_DIR / "dataset" / "coating_data.csv"
+DATA_PATH = BASE_DIR / "dataset" / "coating_data_demo.csv"
 MODEL_PATH = BASE_DIR / "models" / "random_forest_model.pkl"
 
 # Six input parameters
